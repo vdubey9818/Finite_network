@@ -2,7 +2,7 @@
 
 Python code for studying evolutionary stability, invasion resistance, replacement resistance, drift and diffusion, and fixation probabilities in finite populations on networks. The scripts are organized by main and supplementary figure number.
 
-The examples include two-strategy coordination and anti-coordination games, Harmony, Prisoner's Dilemma, Snowdrift, and three-strategy games including Rock-Paper-Scissors (RPS) etc.
+The examples include two-strategy coordination and anti-coordination games, Harmony, Prisoner's Dilemma, Snowdrift, and three-strategy games including Rock-Paper-Scissors (RPS), Hawk-Dove-Bourgeois (HDB) game, etc.
 
 ## Repository structure
 
